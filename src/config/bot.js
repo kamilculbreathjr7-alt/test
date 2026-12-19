@@ -277,10 +277,10 @@ export const botConfig = {
     maximumDuration: 2592000000,
 
     // Role IDs allowed to host giveaways.
-    allowedRoles: [Dev],
+    allowedRoles: [],
 
     // Role IDs that bypass giveaway restrictions.
-    bypassRoles: [Dev],
+    bypassRoles: [],
   },
 
   // =========================
